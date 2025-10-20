@@ -23,9 +23,9 @@
     "tailwindcss": "^4.1.9",
     "typescript": "^5"
   },
-   "scripts": {
+  "scripts": {
     "dev": "next dev ",
-    "build": "next build --turbopack",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   }
